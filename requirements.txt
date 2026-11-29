@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+PyPDF2
+sentence-transformers
+scikit-learn
+google-genai
